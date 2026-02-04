@@ -1,4 +1,4 @@
-/* ========== Reset ========== */
+
 * {
   margin: 0;
   padding: 0;
@@ -6,7 +6,7 @@
   font-family: "Segoe UI", Tahoma, sans-serif;
 }
 
-/* ========== Body ========== */
+
 body {
   min-height: 100vh;
   background: #e2e8f0; /* soft gray */
@@ -15,14 +15,14 @@ body {
   align-items: center;
 }
 
-/* ========== Container ========== */
+
 .container {
   width: 100%;
   max-width: 420px;
   padding: 20px;
 }
 
-/* ========== App Card ========== */
+
 .todo-app {
   background-color: #ffffff;
   padding: 28px 24px 32px;
@@ -35,7 +35,7 @@ body {
   transform: translateY(-2px);
 }
 
-/* ========== Heading ========== */
+
 .heading {
   text-align: center;
   font-size: 26px;
@@ -45,7 +45,7 @@ body {
   letter-spacing: 1px;
 }
 
-/* ========== Input Row ========== */
+
 .row {
   display: flex;
   gap: 12px;
@@ -67,7 +67,7 @@ body {
   box-shadow: 0 0 6px rgba(102, 126, 234, 0.3);
 }
 
-/* Button */
+
 button {
   padding: 12px 22px;
   border-radius: 12px;
@@ -85,14 +85,12 @@ button:hover {
   box-shadow: 0 6px 18px rgba(102, 126, 234, 0.35);
 }
 
-/* ========== Task List ========== */
 .todo-app ul {
   list-style: none;
   padding: 0;
   margin: 0;
 }
 
-/* Task item */
 .todo-app ul li {
   position: relative;
   padding: 12px 40px 12px 16px;
@@ -110,14 +108,14 @@ button:hover {
   transform: scale(1.02);
 }
 
-/* Checked task */
+
 .todo-app ul li.checked {
   color: #94a3b8;
   text-decoration: line-through;
   background-color: #f1f5f9;
 }
 
-/* Delete button */
+
 .todo-app ul li span {
   position: absolute;
   right: 12px;
@@ -132,3 +130,4 @@ button:hover {
 .todo-app ul li span:hover {
   color: #e11d48;
 }
+
